@@ -22,7 +22,7 @@ I’m passionate about creating clean, user-friendly, and impactful web experien
 
 ## 🌸 Let’s Connect  
 - 💼 LinkedIn: [linkedin.com/in/wania-khan-25167b35a](https://www.linkedin.com/in/wania-khan-25167b35a/)  
-- 📫 Email: *(add your email here)*  
+- 📫 Email: waniak881@gmail.com  
 
 ---
 ✨ *“Code is like art — every line tells a story.”*  
